@@ -30,7 +30,7 @@ Android Developer and Software Engineer focused on building scalable, offline-fi
 - **Mobile Architecture & UI:** Clean Architecture, Jetpack Compose UI/UX, flat Material Design 3 systems, Lottie animations, custom state/toast hosts
 - **Dependency Injection & Build:** Hilt, Gradle / KSP, offline-first data flows
 - **Design & Engineering Workflow:** Figma prototyping, Low-Fi to High-Fi validation, Git workflows, AI-assisted development
-- **Projects & Domains:** Time-management & habit apps (**Laaky**), offline-first workshop accounting (**Kaveh**), freelance Android apps (**fitman**, **koloopchi**), early-stage audio/tuner UX (**Eastern Instruments**), and web full-stack exploration (**Zarsaran**)
+- **Projects & Domains:** Time-management & habit apps (**Laaky**), offline-first workshop accounting (**Kaveh**), freelance Android apps (**fitman**, **koloopchi**), early-stage audio/tuner UX (**Eastern Instruments**)
 
 ## Connect with Me
 
